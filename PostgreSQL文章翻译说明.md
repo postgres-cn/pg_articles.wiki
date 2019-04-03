@@ -32,7 +32,7 @@
 |2|[Who Contributed to PostgreSQL Development in 2018?](https://rhaas.blogspot.com/2019/01/who-contributed-to-postgresql.html)|翻译中|francs|2018-01-25|doudou586|2019-03-05|No|
 |3|[How Much maintenance_work_mem Do I Need?](https://rhaas.blogspot.com/2019/01/how-much-maintenanceworkmem-do-i-need.html)|翻译中|francs|2018-01-25|陈河堆|2018-02-20|已投稿|
 |4|[LOOKING AT MYSQL 8 WITH POSTGRESQL GOGGLES ON](https://www.cybertec-postgresql.com/en/looking-at-mysql-8-with-postgresql-goggles-on/)|待翻译|francs|2018-03-5||||
-|5|[Managing High Availability in PostgreSQL](https://scalegrid.io/blog/managing-high-availability-in-postgresql-part-2/)|待翻译|francs|2018-03-13||||
+|5|[Managing High Availability in PostgreSQL](https://scalegrid.io/blog/managing-high-availability-in-postgresql-part-2/)|翻译中|francs|2018-03-13|韩丹|||
 |6|[Why hot_standby_feedback Can Be Misleading](https://www.enterprisedb.com/blog/why-hotstandbyfeedback-can-be-misleading)|待翻译|陈河堆|2018-03-13||||
 |7|[Why You Should Choose Postgres Over Oracle](https://www.enterprisedb.com/blog/why-you-should-choose-postgres-over-oracle)|待翻译|陈河堆|2018-03-13||||
 |8|[massively parallel Postgres database onto Kubernetes](http://engineering.pivotal.io/post/how_we_moved_a_massively_parallel_postgres_database_onto_kubernetes)|待翻译|陈河堆|2018-03-30||||
