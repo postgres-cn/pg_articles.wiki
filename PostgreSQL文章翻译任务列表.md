@@ -38,4 +38,4 @@
 |8|[massively parallel Postgres database onto Kubernetes](http://engineering.pivotal.io/post/how_we_moved_a_massively_parallel_postgres_database_onto_kubernetes)|待翻译|陈河堆|2018-03-30||||
 |9|[Why CockroachDB and PostgreSQL Are Compatible](https://www.cockroachlabs.com/blog/why-postgres/)|翻译中|fredchenbj|2019-04-14|fredchenbj|2019-4-14|No|
 | 10| [The Internals of PostgreSQL](http://www.interdb.jp/pg/index.html "The Internals of PostgreSQL") |翻译中 | qinghui.guo     | 2019-04-14 | qinghui.guo | 无| 否|
-|11|[GPU Accelerated SQL queries with PostgreSQL & PG-Strom in OpenShift-3.10](https://blog.openshift.com/gpu-accelerated-sql-queries-with-postgresql-pg-strom-in-openshift-3-10/ "GPU Accelerated SQL queries with PostgreSQL & PG-Strom in OpenShift-3.10")|翻译中|JunpengCode|2019-4-14||否|
+|11|[GPU Accelerated SQL queries with PostgreSQL & PG-Strom in OpenShift-3.10](https://blog.openshift.com/gpu-accelerated-sql-queries-with-postgresql-pg-strom-in-openshift-3-10/ "GPU Accelerated SQL queries with PostgreSQL & PG-Strom in OpenShift-3.10")|翻译中|JunpengCode|2019-4-14||无|
