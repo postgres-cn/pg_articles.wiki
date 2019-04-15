@@ -42,4 +42,4 @@
 |12|[Understanding caching in Postgres - An in-depth guide](https://madusudanan.com/blog/understanding-postgres-caching-in-depth/)|翻译中|LittleWuCoding|2019-4-14|LittleWuCoding|无|否|
 |13|[An intelligent storage for PostgreSQL database](http://heterodb.com/blobs/P7130_KAIGAI_SSD2GPU_FIXTYPO.pdf)|完成|朱君鹏|2019-4-15|朱君鹏|2019-4-15|否|
 |14|[PG-Strom Manual](https://heterodb.github.io/pg-strom/)|翻译中|朱君鹏|2019-4-15|朱君鹏|无|否|
-|15|[pgBackRest - Performing Backups on a Standby Cluster](https://info.crunchydata.com/blog/pgbackrest-performing-backups-on-a-standby-cluster)|已翻译|秦红胜|2019-4-15|秦红胜|无|否|
+|15|[pgBackRest - Performing Backups on a Standby Cluster](https://info.crunchydata.com/blog/pgbackrest-performing-backups-on-a-standby-cluster)|已翻译|秦红胜|2019-4-10|秦红胜|2018-04-15|已投稿|
