@@ -34,7 +34,7 @@
 |4|[LOOKING AT MYSQL 8 WITH POSTGRESQL GOGGLES ON](https://www.cybertec-postgresql.com/en/looking-at-mysql-8-with-postgresql-goggles-on/)|翻译中|francs|2018-03-5|李冉|||
 |5|[Managing High Availability in PostgreSQL](https://scalegrid.io/blog/managing-high-availability-in-postgresql-part-2/)|翻译中|francs|2018-03-13|韩丹|||
 |6|[Why hot_standby_feedback Can Be Misleading](https://www.enterprisedb.com/blog/why-hotstandbyfeedback-can-be-misleading)|翻译中|陈河堆|2018-03-13|陈雁飞|无|NO|
-|7|[Why You Should Choose Postgres Over Oracle](https://www.enterprisedb.com/blog/why-you-should-choose-postgres-over-oracle)|翻译中|陈河堆|2018-03-13|KevinZhan|allen7lee|NO|
+|7|[Why You Should Choose Postgres Over Oracle](https://www.enterprisedb.com/blog/why-you-should-choose-postgres-over-oracle)|翻译中|陈河堆|2018-03-13|KevinZhan|无|NO|
 |8|[massively parallel Postgres database onto Kubernetes](http://engineering.pivotal.io/post/how_we_moved_a_massively_parallel_postgres_database_onto_kubernetes)|待翻译|陈河堆|2018-03-30||||
 |9|[Why CockroachDB and PostgreSQL Are Compatible](https://www.cockroachlabs.com/blog/why-postgres/)|翻译中|fredchenbj|2019-04-14|fredchenbj|2019-4-14|No|
 | 10| [The Internals of PostgreSQL](http://www.interdb.jp/pg/index.html "The Internals of PostgreSQL") |翻译中 | qinghui.guo     | 2019-04-14 | qinghui.guo | 无| 否|
