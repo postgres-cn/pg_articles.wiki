@@ -40,3 +40,4 @@
 | 10| [The Internals of PostgreSQL](http://www.interdb.jp/pg/index.html "The Internals of PostgreSQL") |翻译中 | qinghui.guo     | 2019-04-14 | qinghui.guo | 无| 否|
 |11|[GPU Accelerated SQL queries with PostgreSQL & PG-Strom in OpenShift-3.10](https://blog.openshift.com/gpu-accelerated-sql-queries-with-postgresql-pg-strom-in-openshift-3-10/ "GPU Accelerated SQL queries with PostgreSQL & PG-Strom in OpenShift-3.10")|完成|朱君鹏|2019-4-14|JunpengCode|无|否|
 |12|[Understanding caching in Postgres - An in-depth guide](https://madusudanan.com/blog/understanding-postgres-caching-in-depth/)|翻译中|LittleWuCoding|2019-4-14|LittleWuCoding|无|否|
+|13|[An intelligent storage for PostgreSQL database](http://heterodb.com/blobs/P7130_KAIGAI_SSD2GPU_FIXTYPO.pdf)|翻译中|JunpengCode|2019-4-15|朱君鹏|无|否|
