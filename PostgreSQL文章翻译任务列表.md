@@ -14,7 +14,7 @@
 
 3. 向社区投稿
 
-    （1）文章翻译完成之后首先上传到[已翻译](https://github.com/chenhedui/PG-Articles/tree/master/%E5%B7%B2%E7%BF%BB%E8%AF%91)目录下，以便归档。
+    （1）文章翻译完成之后首先上传到[已翻译](https://github.com/postgres-cn/pg_articles/tree/master/%E5%B7%B2%E7%BF%BB%E8%AF%91)目录下，以便归档。
 
     （2）确认文章翻译准确无误（至少由另一名志愿者审校已翻译稿件），并通知PostgreSQL中文社区文章翻译管理员陈河堆审校确认，之后可以以自己个人或所在公司的的名义发邮件到press@postgres.cn向PG中国社区投稿，投稿格式要求为word格式，投稿翻译文章时请注明原文出处。
 
