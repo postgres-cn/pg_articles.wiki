@@ -44,4 +44,4 @@
 |14|[PG-Strom Manual](https://heterodb.github.io/pg-strom/)|翻译中|朱君鹏|2019-4-15|朱君鹏|无|否|
 |15|[pgBackRest - Performing Backups on a Standby Cluster](https://info.crunchydata.com/blog/pgbackrest-performing-backups-on-a-standby-cluster)|已翻译|秦红胜|2019-4-10|秦红胜|2018-04-15|已投稿|
 |16|[GPU-based Sorting in PostgreSQL](https://pdfs.semanticscholar.org/869f/beb4db447174d4c6a475e942a2607465a410.pdf)|完成|朱君鹏|2019-4-16|朱君鹏|2018-4-16|否|
-16|[GPU-based PostgreSQL Extensions for Scalable High-throughput Pattern Matching](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=6977041)|完成|朱君鹏|2019-4-18|朱君鹏|2018-4-18|否|
+|17|[GPU-based PostgreSQL Extensions for Scalable High-throughput Pattern Matching](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=6977041)|完成|朱君鹏|2019-4-18|朱君鹏|2018-4-18|否|
