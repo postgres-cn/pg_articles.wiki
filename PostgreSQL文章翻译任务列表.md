@@ -33,7 +33,7 @@
 |3|[How Much maintenance_work_mem Do I Need?](https://rhaas.blogspot.com/2019/01/how-much-maintenanceworkmem-do-i-need.html)|翻译中|francs|2018-01-25|陈河堆|2018-02-20|已投稿|
 |4|[LOOKING AT MYSQL 8 WITH POSTGRESQL GOGGLES ON](https://www.cybertec-postgresql.com/en/looking-at-mysql-8-with-postgresql-goggles-on/)|翻译中|francs|2018-03-5|李冉|||
 |5|[Managing High Availability in PostgreSQL](https://scalegrid.io/blog/managing-high-availability-in-postgresql-part-2/)|翻译中|francs|2018-03-13|韩丹|||
-|6|[Why hot_standby_feedback Can Be Misleading](https://www.enterprisedb.com/blog/why-hotstandbyfeedback-can-be-misleading)|翻译中|陈河堆|2018-03-13|陈雁飞|无|NO|
+|6|[Why hot_standby_feedback Can Be Misleading](https://www.enterprisedb.com/blog/why-hotstandbyfeedback-can-be-misleading)|完成|陈河堆|2018-03-13|陈雁飞|2019-4-20|NO|
 |7|[Why You Should Choose Postgres Over Oracle](https://www.enterprisedb.com/blog/why-you-should-choose-postgres-over-oracle)|已翻译|陈河堆|2018-03-13|KevinZhan|2019-4-17|已投稿|
 |8|[massively parallel Postgres database onto Kubernetes](http://engineering.pivotal.io/post/how_we_moved_a_massively_parallel_postgres_database_onto_kubernetes)|翻译中|陈河堆|2018-03-30|[allen7lee](https://github.com/allen7lee)|无|2019-4-15|
 |9|[Why CockroachDB and PostgreSQL Are Compatible](https://www.cockroachlabs.com/blog/why-postgres/)|翻译中|fredchenbj|2019-04-14|fredchenbj|2019-4-14|No|
@@ -46,3 +46,4 @@
 |16|[GPU-based Sorting in PostgreSQL](https://pdfs.semanticscholar.org/869f/beb4db447174d4c6a475e942a2607465a410.pdf)|完成|朱君鹏|2019-4-16|朱君鹏|2018-4-16|否|
 |17|[GPU-based PostgreSQL Extensions for Scalable High-throughput Pattern Matching](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=6977041)|完成|朱君鹏|2019-4-18|朱君鹏|2018-4-18|否|
 |18|[Optimizing storage of small tables in PostgreSQL 12](https://www.2ndquadrant.com/en/blog/optimizing-storage-small-tables-postgresql-12/)|翻译中|Nail|2019-4-19|Nail|无|否|
+|19|[ADDING AN INDEX CAN DECREASE SELECT PERFORMANCE](https://www.cybertec-postgresql.com/en/index-decreases-select-performance/)|翻译中|陈雁飞|2019-4-20|陈雁飞|无|否|
