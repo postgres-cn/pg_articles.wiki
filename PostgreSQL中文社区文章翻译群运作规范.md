@@ -28,6 +28,6 @@
 
 ## 五、其他说明：
  
- 1.具体工作流程参见PG文章翻译群github空间（https://github.com/postgres-cn/pg_articles）。
+ 1.具体工作流程参见PG文章翻译群github空间（https://github.com/postgres-cn/pg_articles ）。
 
  2.翻译好的文章请发给PG文章翻译群负责人（陈河堆）审阅并推荐发表。
