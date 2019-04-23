@@ -45,6 +45,6 @@
 |15|[pgBackRest - Performing Backups on a Standby Cluster](https://info.crunchydata.com/blog/pgbackrest-performing-backups-on-a-standby-cluster)|已翻译|秦红胜|2019-4-10|秦红胜|2018-04-15|已投稿|
 |16|[GPU-based Sorting in PostgreSQL](https://pdfs.semanticscholar.org/869f/beb4db447174d4c6a475e942a2607465a410.pdf)|完成|朱君鹏|2019-4-16|朱君鹏|2018-4-16|否|
 |17|[GPU-based PostgreSQL Extensions for Scalable High-throughput Pattern Matching](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=6977041)|完成|朱君鹏|2019-4-18|朱君鹏|2018-4-18|否|
-|18|[Optimizing storage of small tables in PostgreSQL 12](https://www.2ndquadrant.com/en/blog/optimizing-storage-small-tables-postgresql-12/)|翻译中|Nail|2019-4-19|Nail|无|否|
+|18|[Optimizing storage of small tables in PostgreSQL 12](https://www.2ndquadrant.com/en/blog/optimizing-storage-small-tables-postgresql-12/)|完成|Nail|2019-4-19|Nail|无|否|
 |19|[ADDING AN INDEX CAN DECREASE SELECT PERFORMANCE](https://www.cybertec-postgresql.com/en/index-decreases-select-performance/)|翻译中|陈雁飞|2019-4-20|陈雁飞|无|否|
 |20|[PostgreSQL: Access ClickHouse, One of the Fastest Column DBMSs, With clickhousedb_fdw](https://www.percona.com/blog/2019/03/29/postgresql-access-clickhouse-one-of-the-fastest-column-dbmss-with-clickhousedb_fdw/)|翻译中|李红艳|2019-4-20|李红艳|无|否|
