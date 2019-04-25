@@ -35,7 +35,7 @@
 |5|[Managing High Availability in PostgreSQL](https://scalegrid.io/blog/managing-high-availability-in-postgresql-part-2/)|翻译中|francs|2018-03-13|韩丹|||
 |6|[Why hot_standby_feedback Can Be Misleading](https://www.enterprisedb.com/blog/why-hotstandbyfeedback-can-be-misleading)|完成|陈河堆|2018-03-13|陈雁飞|2019-4-20|NO|
 |7|[Why You Should Choose Postgres Over Oracle](https://www.enterprisedb.com/blog/why-you-should-choose-postgres-over-oracle)|已翻译|陈河堆|2018-03-13|KevinZhan|2019-4-17|已投稿|
-|8|[massively parallel Postgres database onto Kubernetes](http://engineering.pivotal.io/post/how_we_moved_a_massively_parallel_postgres_database_onto_kubernetes)|翻译中|陈河堆|2018-03-30|[allen7lee](https://github.com/allen7lee)|无|2019-4-15|
+|8|[massively parallel Postgres database onto Kubernetes](http://engineering.pivotal.io/post/how_we_moved_a_massively_parallel_postgres_database_onto_kubernetes)|翻译中|陈河堆|2018-03-30|[allen7lee](https://github.com/allen7lee)|2019-4-25|已投稿|
 |9|[Why CockroachDB and PostgreSQL Are Compatible](https://www.cockroachlabs.com/blog/why-postgres/)|翻译中|fredchenbj|2019-04-14|fredchenbj|2019-4-14|No|
 | 10| [The Internals of PostgreSQL](http://www.interdb.jp/pg/index.html "The Internals of PostgreSQL") |翻译中 | qinghui.guo     | 2019-04-14 | qinghui.guo | 无| 否|
 |11|[GPU Accelerated SQL queries with PostgreSQL & PG-Strom in OpenShift-3.10](https://blog.openshift.com/gpu-accelerated-sql-queries-with-postgresql-pg-strom-in-openshift-3-10/ "GPU Accelerated SQL queries with PostgreSQL & PG-Strom in OpenShift-3.10")|完成|朱君鹏|2019-4-14|朱君鹏|2019-4-15|否|
