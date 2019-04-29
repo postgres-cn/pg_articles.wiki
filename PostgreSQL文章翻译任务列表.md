@@ -39,7 +39,7 @@
 |9|[Why CockroachDB and PostgreSQL Are Compatible](https://www.cockroachlabs.com/blog/why-postgres/)|翻译中|fredchenbj|2019-04-14|fredchenbj|2019-4-14|No|
 | 10| [The Internals of PostgreSQL](http://www.interdb.jp/pg/index.html "The Internals of PostgreSQL") |翻译中 | qinghui.guo     | 2019-04-14 | qinghui.guo | 无| 否|
 |11|[GPU Accelerated SQL queries with PostgreSQL & PG-Strom in OpenShift-3.10](https://blog.openshift.com/gpu-accelerated-sql-queries-with-postgresql-pg-strom-in-openshift-3-10/ "GPU Accelerated SQL queries with PostgreSQL & PG-Strom in OpenShift-3.10")|完成|朱君鹏|2019-4-14|朱君鹏|2019-4-15|否|
-|12|[Understanding caching in Postgres - An in-depth guide](https://madusudanan.com/blog/understanding-postgres-caching-in-depth/)|完成|LittleWuCoding|2019-4-14|LittleWuCoding|2019-4-29|否|
+|12|[Understanding caching in Postgres - An in-depth guide](https://madusudanan.com/blog/understanding-postgres-caching-in-depth/)|完成|LittleWuCoding|2019-4-14|LittleWuCoding|2019-4-29|已投稿|
 |13|[An intelligent storage for PostgreSQL database](http://heterodb.com/blobs/P7130_KAIGAI_SSD2GPU_FIXTYPO.pdf)|完成|朱君鹏|2019-4-15|朱君鹏|2019-4-15|否|
 |14|[PG-Strom Manual](https://heterodb.github.io/pg-strom/)|翻译中|朱君鹏|2019-4-15|朱君鹏|无|否|
 |15|[pgBackRest - Performing Backups on a Standby Cluster](https://info.crunchydata.com/blog/pgbackrest-performing-backups-on-a-standby-cluster)|已翻译|秦红胜|2019-4-10|秦红胜|2018-04-15|已投稿|
