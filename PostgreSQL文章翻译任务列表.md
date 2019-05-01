@@ -22,11 +22,11 @@
 
 ## 2. 翻译任务列表
 
-翻译状态:待翻译，翻译中，完成
+翻译状态:待翻译，翻译中，已校对，已投稿，已发表
 
 备注：若文章链接无法打开，请自行翻墙
 
-|NO|文章(标题&URL地址)|翻译状态|提交者|提交日期|翻译者|翻译日期|是否已投稿？|
+|NO|文章(标题&URL地址)|翻译状态|提交者|提交日期|翻译者+校对者|翻译日期|是否已投稿？|
 |---|----------------|------|-------|-----------------|-------|-----|---|
 |1|[The Curious Case of Split WAL Files](http://richyen.com/replication/postgres/2019/01/22/split_wal_files.html)|完成|francs|2018-01-24|彭煜玮|2018-01-28|已投稿|
 |2|[Who Contributed to PostgreSQL Development in 2018?](https://rhaas.blogspot.com/2019/01/who-contributed-to-postgresql.html)|翻译中|francs|2018-01-25|doudou586|2019-03-05|No|
