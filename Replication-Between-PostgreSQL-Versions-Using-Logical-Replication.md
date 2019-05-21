@@ -1,1 +1,0 @@
-Replication Between PostgreSQL Versions Using Logical Replication
