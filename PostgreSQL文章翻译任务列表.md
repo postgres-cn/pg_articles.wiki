@@ -53,3 +53,9 @@
 |21|[A Close Look at the Index Include Clause](https://use-the-index-luke.com/blog/2019-04/include-columns-in-btree-indexes)|翻译中|陈雁飞|2019-5-4|陈雁飞|2019-6-16|否|
 |22|[Replication Between PostgreSQL Versions Using Logical Replication](https://www.percona.com/blog/2019/04/04/replication-between-postgresql-versions-using-logical-replication/)|已校对|崔鹏|2019-5-21|Qinghui.guo|2019-5-09|否|
 |23|[PostgreSQL Locking Revealed](https://www.linkedin.com/pulse/postgresql-locking-revealed-petar-partlov)|翻译中|陈雁飞|2019-6-16|陈雁飞|NO|否|
+|24|[Writing Postgres Extensions - the Basics](http://big-elephants.com/2015-10/writing-postgres-extensions-part-i/)|翻译中|李阳|2019-6-19|李阳|NO|否|
+|25|[Writing Postgres Extensions - Types and Operators](http://big-elephants.com/2015-10/writing-postgres-extensions-part-ii/)|翻译中|李阳|2019-6-19|李阳|NO|否|
+|26|[Writing Postgres Extensions - Debugging](http://big-elephants.com/2015-10/writing-postgres-extensions-part-iii/)|翻译中|李阳|2019-6-19|李阳|NO|否|
+|27|[Writing Postgres Extensions - Testing](http://big-elephants.com/2015-10/writing-postgres-extensions-part-iv/)|翻译中|李阳|2019-6-19|李阳|NO|否|
+|28|[Writing Postgres Extensions Code Organization and Versioning](http://big-elephants.com/2015-10/writing-postgres-extensions-part-v/)|翻译中|李阳|2019-6-19|李阳|NO|否|
+
