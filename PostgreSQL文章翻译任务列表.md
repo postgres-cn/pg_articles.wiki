@@ -58,4 +58,7 @@
 |26|[Writing Postgres Extensions - Debugging](http://big-elephants.com/2015-10/writing-postgres-extensions-part-iii/)|翻译中|李阳|2019-6-19|李阳|NO|否|
 |27|[Writing Postgres Extensions - Testing](http://big-elephants.com/2015-10/writing-postgres-extensions-part-iv/)|翻译中|李阳|2019-6-19|李阳|NO|否|
 |28|[Writing Postgres Extensions Code Organization and Versioning](http://big-elephants.com/2015-10/writing-postgres-extensions-part-v/)|翻译中|李阳|2019-6-19|李阳|NO|否|
+|29|[Full Speed Ahead 3D Spatial Database Acceleration with GPUs](https://arxiv.org/pdf/1808.09571.pdf)|翻译中|朱君鹏|2019-8-16|朱君鹏|NO|否|
+
+
 
