@@ -58,7 +58,7 @@
 |26|[Writing Postgres Extensions - Debugging](http://big-elephants.com/2015-10/writing-postgres-extensions-part-iii/)|翻译中|李阳|2019-6-19|李阳|NO|否|
 |27|[Writing Postgres Extensions - Testing](http://big-elephants.com/2015-10/writing-postgres-extensions-part-iv/)|翻译中|李阳|2019-6-19|李阳|NO|否|
 |28|[Writing Postgres Extensions Code Organization and Versioning](http://big-elephants.com/2015-10/writing-postgres-extensions-part-v/)|翻译中|李阳|2019-6-19|李阳|NO|否|
-|29|[PgCuckoo: Laying Plan Eggs in PostgreSQL’s Nest](https://db.inf.uni-tuebingen.de/staticfiles/publications/pgcuckoo-laying-plan-eggs.pdf)|翻译中|朱君鹏|2019-8-21|朱君鹏|NO|否|
+|29|[Performing External Join Operator on PostgreSQL with Data Transfer Approach](http://delivery.acm.org/10.1145/3150000/3149480/p271-takizawa.pdf?ip=49.52.10.212&id=3149480&acc=ACTIVE%20SERVICE&key=BF85BBA5741FDC6E%2E035EACC12F524219%2E4D4702B0C3E38B35%2E4D4702B0C3E38B35&__acm__=1566364826_655dbd5f5a939077745d44e6273f9636f)|翻译中|朱君鹏|2019-8-21|朱君鹏|NO|否|
 
 
 
