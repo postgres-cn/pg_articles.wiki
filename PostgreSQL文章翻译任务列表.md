@@ -61,6 +61,7 @@
 |29|[Performing External Join Operator on PostgreSQL with Data Transfer Approach](http://delivery.acm.org/10.1145/3150000/3149480/p271-takizawa.pdf?ip=49.52.10.212&id=3149480&acc=ACTIVE%20SERVICE&key=BF85BBA5741FDC6E%2E035EACC12F524219%2E4D4702B0C3E38B35%2E4D4702B0C3E38B35&__acm__=1566364826_655dbd5f5a939077745d44e6273f9636f)|已发表|朱君鹏|2019-8-21|朱君鹏|NO|否|
 |30|[Parallel queries in PostgreSQL](https://www.percona.com/blog/2019/02/21/parallel-queries-in-postgresql/)|翻译中|朱君鹏|2019-8-25|朱君鹏|NO|否|
 |31|[Just Upgrade: How PostgreSQL 12 Can Improve Your Performance](https://info.crunchydata.com/blog/just-upgrade-how-postgresql-12-can-improve-your-performance)|完成|陈雁飞|2019-10-1|陈雁飞+李红艳|2019-10-7|否|
+|32|[HOW POSTGRESQL ESTIMATES PARALLEL QUERIES](https://www.cybertec-postgresql.com/en/how-postgresql-estimates-parallel-queries/)|翻译中|陈雁飞|2019-10-13|陈雁飞|NO|否|
 
 
 
