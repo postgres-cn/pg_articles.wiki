@@ -62,6 +62,7 @@
 |30|[Parallel queries in PostgreSQL](https://www.percona.com/blog/2019/02/21/parallel-queries-in-postgresql/)|翻译中|朱君鹏|2019-8-25|朱君鹏|NO|否|
 |31|[Just Upgrade: How PostgreSQL 12 Can Improve Your Performance](https://info.crunchydata.com/blog/just-upgrade-how-postgresql-12-can-improve-your-performance)|完成|陈雁飞|2019-10-1|陈雁飞+李红艳|2019-10-7|否|
 |32|[HOW POSTGRESQL ESTIMATES PARALLEL QUERIES](https://www.cybertec-postgresql.com/en/how-postgresql-estimates-parallel-queries/)|翻译中|陈雁飞|2019-10-13|陈雁飞|NO|否|
+|33|[POSTGRESQL: PARALLEL CREATE INDEX FOR BETTER PERFORMANCE](https://www.cybertec-postgresql.com/en/postgresql-parallel-create-index-for-better-performance/)|翻译中|陈雁飞|2019-10-13|陈雁飞|NO|否|
 
 
 
